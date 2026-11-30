@@ -10,7 +10,8 @@ HTML, published as is. Editing a file here puts it live in about 30 seconds.
 | `/` | `index.html` |
 | `/privacy/` | `privacy/index.html` |
 | `/support/` | `support/index.html` |
-| `/terms/` | `terms/index.html`, the terms of use, doubling as the EULA |
+| `/terms/` | `terms/index.html`, the terms of use, in addition to Apple's standard EULA |
+| `/delete-account/` | `delete-account/index.html`, how to delete an account with or without the app |
 | `/tos/`, `/eula/` | redirects to `/terms/`, so a guessed URL still lands |
 
 `CNAME` holds the custom domain. Do not delete it: Pages resets the domain without it.
@@ -44,9 +45,9 @@ The public contact address is **`timber@thore.me`**, an alias in one.com's E-mai
 ## What the privacy policy states (check against the app when it changes)
 
 - Without an account nothing reaches the server (`APIAuth`: no session, no request).
-- Azure North Europe; database backups 14 days; Application Insights 90 days.
-- Account deletion: hidden at once, erased by `AccountPurge` after 30 days.
+- Azure North Europe; database backups 14 days; Application Insights 30 days.
+- Account deletion: hidden at once, erased by `AccountPurge` after 30 days, backups 14 days later.
 - Location: one fix at about 100 m per drink, water, meal or party end; "Always" only for
   starting a drink from the Lock Screen.
-- Claude drafts pass through the server as a push and are not stored; connector tokens are
-  kept hashed.
+- Claude drafts pass through the server as a push and are not stored; a connector key stops
+  working when Claude is signed out.

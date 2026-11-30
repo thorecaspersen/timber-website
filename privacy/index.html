@@ -15,22 +15,27 @@
 </header>
 
 <h1>Privatlivspolitik</h1>
-<p class="date">Senest opdateret 29. november 2026</p>
+<p class="date">Senest opdateret 30. november 2026</p>
 
 <p class="lede">Timber hjælper dig med at holde styr på, hvad du drikker, og hvordan du har det
-dagen derpå. Uden konto bliver alt det, du logger, på din telefon. Med en konto gemmes det på vores server i EU,
+dagen derpå. Uden konto bliver alt det, du logger, på din telefon. Kun tale kan blive sendt til
+Apple for at blive lavet om til tekst. Med en konto gemmes det på vores server i EU,
 så det følger med dig til en ny telefon. Der er ingen annoncer, ingen sporing og intet salg af
 data.</p>
 
 <h2>Hvem er ansvarlig</h2>
-<p>Timber drives af en privatperson i Danmark. Kontakt:
+<p>Timber drives af Thore Caspersen, en privatperson i Danmark. Kontakt:
 <a href="mailto:timber@thore.me">timber@thore.me</a>.</p>
 
 <h2>Uden konto</h2>
-<p><b>Uden konto forlader det, du logger, aldrig din telefon og dit ur.</b> Du kan bruge hele
-appen uden at logge ind, og så bliver intet af det herunder sendt til os. Når appen starter,
-henter den dog login-opsætningen hos vores login-udbyder (Clerk). Det sender et tilfældigt
-enheds-id, telefonens model og iOS-version, men intet af det, du logger.</p>
+<p><b>Uden konto forlader det, du logger, aldrig din telefon og dit ur.</b> Den eneste undtagelse
+er tale: kan telefonen ikke selv lave det, du siger, om til tekst, sendes optagelsen til Apple
+(se Foto, tale og AI). Du kan bruge hele appen uden at logge ind, og så bliver intet af det
+herunder sendt til os. Når appen starter, og hver gang du vender tilbage til den, henter den dog
+login-opsætningen hos vores login-udbyder (Clerk). Forespørgslen indeholder et id, som Apple
+giver en udviklers apps på telefonen, telefonens model, iOS-versionen og appens version. Id'et er
+ikke tilfældigt: udviklerens andre apps på telefonen får det samme. Som enhver forespørgsel på
+internettet kommer den fra telefonens IP-adresse. Intet af det, du logger, bliver sendt med.</p>
 
 <h2>Med en konto: hvad vi gemmer, og hvorfor</h2>
 <p>Når du logger ind, gemmes dine data på kontoen, så de kommer tilbage, når du logger ind på en
@@ -40,11 +45,12 @@ ny telefon. Alt herunder er knyttet til din konto, bruges kun til at appen virke
 <table>
 <tr><th>Data</th><th>Hvorfor</th></tr>
 <tr><td><b>E-mailadresse</b></td><td>Login. Bruger du Apples “Skjul min e-mail”, får vi kun Apples videresendelsesadresse, aldrig din rigtige.</td></tr>
+<tr><td><b>Navn og profilbillede</b></td><td>Kun hvis du logger ind med Apple eller Google. Så får vores login-udbyder det navn, de giver videre, og fra Google også dit profilbillede. Timber viser dem ikke og bruger dem ikke.</td></tr>
 <tr><td><b>Bruger-id</b></td><td>Nøglen til din konto.</td></tr>
-<tr><td><b>Enheds-id og push-tokens</b></td><td>Så synkronisering og beskeder når frem til den rigtige telefon. Det gælder også kortet på låseskærmen: telefonen sender, hvad kortet skal vise de næste minutter, og serveren sender det videre gennem Apples push-tjeneste. Serveren holder det kun i hukommelsen.</td></tr>
-<tr><td><b>Det du drikker og spiser</b></td><td>Genstande (navn, størrelse, styrke og tidspunkter), vand, måltider, fester og før festen.</td></tr>
+<tr><td><b>Enheds-id og push-tokens</b></td><td>Enheds-id'et sendes med, når telefonen synkroniserer, så fejl kan findes i serverens logs. Push-tokens er til, at beskeder når frem til den rigtige telefon: Claudes forslag og kortet på låseskærmen. For kortet sender telefonen, hvad det skal vise de næste minutter, og serveren sender det videre gennem Apples push-tjeneste. Serveren holder det kun i hukommelsen.</td></tr>
+<tr><td><b>Det du drikker og spiser</b></td><td>Genstande (navn, størrelse, styrke og tidspunkter), vand, måltider, fester og før festen. En fest gemmer også sin tidszone, og om du var på ferie eller i udlandet, hvis du har markeret det.</td></tr>
 <tr><td><b>Helbred</b></td><td>Vægt og køn (til at regne promille og tempo), hvordan du har det dagen derpå (tømmermænd fra 1 til 10, søvn, træthed og det du mærker) og det du tager, fx en hovedpinepille. Det bruges kun til appens egne beregninger og visninger.</td></tr>
-<tr><td><b>Placering</b></td><td><b>Frivillig.</b> Når du starter eller afslutter en genstand, logger vand eller et måltid, eller festen slutter, gemmes én position (ca. 100 m), så du kan se på kortet, hvor aftenen gik hen. Der følges aldrig med i baggrunden. Tillader du “Altid”, bruges det kun til at gemme positionen, når du starter en genstand fra låseskærmen. Siger du nej, virker resten af appen uændret, og du kan slå det fra i appen under <b>Gem placeringer</b>.</td></tr>
+<tr><td><b>Placering</b></td><td><b>Frivillig.</b> Når du starter eller afslutter en genstand, logger vand eller et måltid, eller festen slutter, gemmes én position (ca. 100 m), så du kan se på kortet, hvor aftenen gik hen. Der følges aldrig med i baggrunden. Tillader du “Altid”, bruges det kun til at gemme positionen, når du starter en genstand fra låseskærmen. Siger du nej, virker resten af appen uændret, og du kan slå det fra i appen under <b>Gem placeringer</b>. Knappen <b>Slet alle placeringer</b> i appens indstillinger sletter de gemte positioner, både på telefonen og på serveren.</td></tr>
 <tr><td><b>Dit indhold</b></td><td>Noter, titler, milepæle, det der hjælper, og alt andet du selv skriver.</td></tr>
 <tr><td><b>Dine indstillinger</b></td><td>Fx din tømmermændsskala, dit mål og max, låseskærmens kort og påmindelser om vand.</td></tr>
 </table>
@@ -57,84 +63,105 @@ analyse-, reklame- eller crashværktøjer i appen.</p>
   <li><b>Et foto</b> af en etiket eller et menukort læses på telefonen (Tekstscanner eller Apple
   Intelligence) og sendes ikke til os.</li>
   <li><b>Siger du</b>, hvordan du har det, laves talen om til tekst af Apples talegenkendelse, på
-  selve iPhonen, når den kan.</li>
+  selve iPhonen, når den kan. Kan telefonen ikke selv, sendes optagelsen af det, du siger, til
+  Apple, som laver den om til tekst.</li>
   <li><b>Vælger du Claude</b>, taler du med Claude i Anthropics egen app, på din egen
   Claude-konto, og Anthropics vilkår gælder. Claude sender sit forslag gennem vores server til
-  din telefon som en besked. Serveren gemmer ikke forslaget. Når du forbinder Claude, gemmer
-  serveren en nøgle til forbindelsen (som en hash), indtil du logger Claude ud.</li>
+  din telefon som en besked. Serveren gemmer ikke forslaget. Når du forbinder Claude, får
+  forbindelsen en nøgle, som holder op med at virke, i det øjeblik du logger Claude ud.</li>
 </ul>
 
 <h2>Hvorfor vi må</h2>
-<p>Vi behandler dine data, fordi du selv beder om det: du opretter en konto for at have dine
-data med dig. Oplysninger om alkohol og helbred behandles på grundlag af dit udtrykkelige
-samtykke, som du giver ved at oprette kontoen, og som du trækker tilbage ved at slette den.
-Appen siger det på siden Konto, før du opretter kontoen.</p>
+<p>Kontoen og synkroniseringen bygger på aftalen med dig (GDPR art. 6, stk. 1, litra b): du
+opretter en konto for at have dine data med dig. Oplysninger om alkohol og helbred behandles på
+grundlag af dit udtrykkelige samtykke (art. 9, stk. 2, litra a), som du giver ved at oprette
+kontoen, og som du når som helst kan trække tilbage ved at slette den. Appen siger det på siden
+Konto, før du opretter kontoen. Serverens logs og sikkerhedskopier bygger på vores legitime
+interesse i at holde tjenesten sikker og i drift (art. 6, stk. 1, litra f).</p>
 
 <h2>Hvem behandler data for os</h2>
 <table>
 <tr><th>Leverandør</th><th>Rolle</th><th>Hvor</th></tr>
-<tr><td><b>Clerk</b></td><td>Login og kontostyring: e-mail, bruger-id og adgangskode (aldrig i klartekst).</td><td><b>USA</b></td></tr>
+<tr><td><b>Clerk</b></td><td>Login og kontostyring: e-mail, navn og profilbillede (hvis Apple eller Google giver dem videre), bruger-id, adgangskode (aldrig i klartekst) og IP-adresse og enhed ved hvert login.</td><td><b>USA</b></td></tr>
 <tr><td><b>Microsoft Azure</b></td><td>Server og database: alt det, der gemmes med kontoen.</td><td><b>EU</b> (Nordeuropa, Irland)</td></tr>
-<tr><td><b>Apple</b></td><td>Push-beskeder (APNs), låseskærmens kort og Log ind med Apple.</td><td>USA</td></tr>
+<tr><td><b>Apple</b></td><td>Push-beskeder (APNs), låseskærmens kort, Log ind med Apple og talegenkendelse, når telefonen ikke selv kan.</td><td>USA</td></tr>
 <tr><td><b>Google</b></td><td>Kun hvis du logger ind med Google.</td><td>USA</td></tr>
 </table>
+
+<p>Clerk og Microsoft behandler kun data på vores vegne og skal beskytte dem mindst lige så godt,
+som denne politik gør. Apple og Google står for deres del efter deres egne vilkår. Ingen andre
+får adgang til dine data.</p>
 
 <h2>Overførsel til USA</h2>
 <div class="note">
   <p><b>Login-tjenesten er hostet i USA.</b> Timber bruger Clerk til konti, og Clerk opbevarer
-  sine data i USA. Din e-mailadresse og dit bruger-id overføres derfor til og opbevares uden for
-  EU/EØS.</p>
+  sine data i USA. Alt det, Clerk har om dig, overføres derfor til og opbevares uden for EU/EØS:
+  din e-mailadresse, dit bruger-id, din adgangskode (aldrig i klartekst), dit navn og
+  profilbillede, hvis Apple eller Google giver dem videre, og IP-adresse og enhed ved hvert
+  login. Det gælder også forespørgslen ved appens start, som er beskrevet under Uden konto.</p>
   <p><b>Dine drikke- og helbredsdata gør ikke.</b> De ligger i en database i Nordeuropa og
-  forlader ikke EU. Undtagelsen er det, der skal frem til din telefon som en besked:
-  låseskærmens kort og Claudes forslag går gennem Apples push-tjeneste.</p>
+  forlader ikke EU. Der er to undtagelser. Det, der skal frem til din telefon som en besked, går
+  gennem Apples push-tjeneste: låseskærmens kort og Claudes forslag. Og kan telefonen ikke selv
+  lave det, du siger, om til tekst, sendes optagelsen til Apple.</p>
   <p>Overførslen sker på grundlag af de garantier, der er aftalt med Clerk
   (EU-Kommissionens standardkontraktbestemmelser). Bruger du Log ind med Apple eller Google,
   behandler de også dine login-oplysninger i USA efter deres egne vilkår.</p>
 </div>
 
 <h2>Hvor længe gemmer vi det</h2>
-<p>Så længe du har en konto. Sikkerhedskopier af databasen gemmes i 14 dage. Serverens tekniske
-logs (hvilket kald, hvornår, resultatet og telefonens id) gemmes i 90 dage, så fejl kan findes.</p>
+<p>Så længe du har en konto. En post, du sletter i appen, slettes fra serveren sammen med din
+konto, eller når du beder om det. Sikkerhedskopier af databasen gemmes i 14 dage. Serverens tekniske
+logs gemmes i 30 dage, så fejl kan findes. En linje i loggen siger, hvilket kald der blev lavet,
+hvornår, resultatet, telefonens id og hvor mange poster der blev synkroniseret. Der står intet
+af det, du har logget, og ingen positioner.</p>
 
 <div class="note">
   <h3 style="margin-top:0">Når du sletter din konto</h3>
   <p>I appen: <b>Indstillinger → Konto → Slet konto</b>.</p>
   <p>Din konto hos vores login-udbyder slettes med det samme, og dine data forsvinder fra kontoen
-  med det samme. Fra serveren slettes de helt inden for 30 dage, og sikkerhedskopierne er
-  overskrevet 14 dage senere.</p>
+  med det samme. Fra serveren slettes de helt 30 dage efter, at du slettede kontoen. Det gør et
+  job, der kører hver dag. Sikkerhedskopierne er overskrevet 14 dage efter det.</p>
   <p>Din telefon beholder sin egen kopi, indtil du sletter appen.</p>
   <p>Har du brugt Log ind med Apple, så fjern også Timber fra dit Apple-id: på iPhonen under
   <b>Indstillinger → dit navn → Log ind med Apple</b>.</p>
 </div>
 
 <h2>Dine rettigheder</h2>
-<p>Efter GDPR har du ret til indsigt, berigtigelse, sletning, begrænsning og dataportabilitet.
-Du kan selv hente dine data som CSV under <b>Indstillinger → Dine data → Eksportér data</b> og
-selv slette din konto. Alt andet: skriv til <a href="mailto:timber@thore.me">timber@thore.me</a>.
-Du kan klage til <a href="https://www.datatilsynet.dk">Datatilsynet</a>.</p>
+<p>Efter GDPR har du ret til indsigt, berigtigelse, sletning, begrænsning, dataportabilitet og
+indsigelse. Du kan når som helst trække dit samtykke tilbage: slet din konto, eller skriv til
+<a href="mailto:timber@thore.me">timber@thore.me</a>. Du kan selv hente dine data som CSV under
+<b>Indstillinger → Dine data → Eksportér data</b> og selv slette din konto. Alt andet: skriv til
+<a href="mailto:timber@thore.me">timber@thore.me</a>. Du kan klage til
+<a href="https://www.datatilsynet.dk">Datatilsynet</a>.</p>
 
 <h2>Alder</h2>
-<p>Timber er til voksne, der er gamle nok til at drikke alkohol, og er ikke rettet mod personer
-under 18 år.</p>
+<p>Timber er til voksne: du skal være mindst 18 år og gammel nok til lovligt at drikke alkohol,
+der hvor du bor.</p>
 
 <h2>Ændringer</h2>
-<p>Ændrer vi denne politik, opdaterer vi datoen øverst. Væsentlige ændringer varsles i appen.</p>
+<p>Ændrer vi denne politik, opdaterer vi datoen øverst.</p>
 
 <div class="lang">
 <h2 id="en">In English</h2>
 <p class="lede">Timber helps you keep track of what you drink and how you feel the day after.
-Without an account everything you log stays on your phone. With an account it is saved on our server in
+Without an account everything you log stays on your phone. Only speech may be sent to Apple to be
+turned into text. With an account it is saved on our server in
 the EU, so it comes along to a new phone. No ads, no tracking, no sale of data.</p>
 
 <h3>Who is responsible</h3>
-<p>Timber is run by a private individual in Denmark. Contact:
+<p>Timber is run by Thore Caspersen, a private individual in Denmark. Contact:
 <a href="mailto:timber@thore.me">timber@thore.me</a>.</p>
 
 <h3>Without an account</h3>
-<p><b>Without an account what you log never leaves your phone and watch.</b> The whole app
-works without signing in, and then none of the data below is sent to us. When the app starts, it
-does fetch the sign-in setup from our sign-in provider (Clerk). That sends a random device id,
-the phone's model and iOS version, but nothing you log.</p>
+<p><b>Without an account what you log never leaves your phone and watch.</b> The one exception
+is speech: if the phone cannot turn what you say into text itself, the recording is sent to Apple
+(see Photos, speech and AI). The whole app works without signing in, and then none of the data
+below is sent to us. When the app starts, and each time you return to it, it does fetch the
+sign-in setup from our sign-in provider (Clerk). The request carries an identifier that Apple
+gives to one developer's apps on the phone, the phone's model, the iOS version and the app's
+version. The identifier is not random: the developer's other apps on that phone get the same
+one. Like every request on the internet, it comes from the phone's IP address. Nothing you log
+is sent.</p>
 
 <h3>With an account: what we keep, and why</h3>
 <p>When you sign in, your data is saved with the account, so it comes back when you sign in on a
@@ -143,11 +170,12 @@ new phone. Everything below is linked to your account, used only to make the app
 <table>
 <tr><th>Data</th><th>Why</th></tr>
 <tr><td><b>Email address</b></td><td>Sign-in. With Apple's “Hide My Email” we only get Apple's relay address, never your real one.</td></tr>
+<tr><td><b>Name and profile picture</b></td><td>Only if you sign in with Apple or Google. Our sign-in provider then receives the name they hand over, and from Google also your profile picture. Timber does not show or use them.</td></tr>
 <tr><td><b>User ID</b></td><td>The key to your account.</td></tr>
-<tr><td><b>Device ID and push tokens</b></td><td>So syncing and notifications reach the right phone. This includes the Lock Screen card: the phone sends what the card should show over the next minutes, and the server passes it on through Apple's push service. The server holds it in memory only.</td></tr>
-<tr><td><b>What you drink and eat</b></td><td>Drinks (name, size, strength and times), water, meals, parties and before the party.</td></tr>
+<tr><td><b>Device ID and push tokens</b></td><td>The device ID goes with each sync, so errors can be traced in the server's logs. The push tokens make notifications reach the right phone: Claude's suggestions and the Lock Screen card. For the card, the phone sends what it should show over the next minutes, and the server passes it on through Apple's push service. The server holds it in memory only.</td></tr>
+<tr><td><b>What you drink and eat</b></td><td>Drinks (name, size, strength and times), water, meals, parties and before the party. A party also carries its time zone and, if you mark it, that you were on holiday or abroad.</td></tr>
 <tr><td><b>Health</b></td><td>Weight and sex (to work out blood alcohol and pace), how you feel the day after (hangover from 1 to 10, sleep, tiredness and what you feel) and what you take, such as a painkiller. Used only for the app's own calculations and views.</td></tr>
-<tr><td><b>Location</b></td><td><b>Optional.</b> When you start or finish a drink, log water or a meal, or the party ends, one position (about 100&nbsp;m) is saved, so the map can show where the night went. Location is never followed in the background. If you allow “Always”, it is used only to save the position when you start a drink from the Lock Screen. Decline, and the rest of the app works unchanged; you can turn it off in the app under <b>Save locations</b>.</td></tr>
+<tr><td><b>Location</b></td><td><b>Optional.</b> When you start or finish a drink, log water or a meal, or the party ends, one position (about 100&nbsp;m) is saved, so the map can show where the night went. Location is never followed in the background. If you allow “Always”, it is used only to save the position when you start a drink from the Lock Screen. Decline, and the rest of the app works unchanged; you can turn it off in the app under <b>Save locations</b>. The <b>Delete all location data</b> button in the app's settings erases the saved positions, both on the phone and on the server.</td></tr>
 <tr><td><b>Your content</b></td><td>Notes, titles, milestones, what helps, and anything else you write.</td></tr>
 <tr><td><b>Your settings</b></td><td>Such as your hangover scale, your goal and max, the Lock Screen card and water reminders.</td></tr>
 </table>
@@ -159,63 +187,77 @@ analytics, advertising or crash-reporting tools in the app.</p>
   <li><b>A photo</b> of a label or a menu is read on the phone (Text scanner or Apple
   Intelligence) and is not sent to us.</li>
   <li><b>When you speak</b> about how you feel, Apple's speech recognition turns it into text, on
-  the iPhone itself when it can.</li>
+  the iPhone itself when it can. When the phone cannot do it itself, the recording of what you say
+  is sent to Apple, which turns it into text.</li>
   <li><b>If you choose Claude</b>, you talk with Claude in Anthropic's own app, on your own Claude
   account, and Anthropic's terms apply. Claude sends its suggestion through our server to your
   phone as a notification. The server does not store the suggestion. When you connect Claude,
-  the server keeps a key for the connection (as a hash) until you sign Claude out.</li>
+  the connection gets a key, which stops working the moment you sign Claude out.</li>
 </ul>
 
 <h3>Legal basis</h3>
-<p>We process your data because you ask us to: you create an account to keep your data with you.
-Information about alcohol and health is processed on the basis of your explicit consent, which
-you give by creating the account and withdraw by deleting it. The app says so on the Account
-page, before you create the account.</p>
+<p>The account and syncing rest on our agreement with you (GDPR art. 6(1)(b)): you create an
+account to keep your data with you. Information about alcohol and health is processed on the
+basis of your explicit consent (art. 9(2)(a)), which you give by creating the account and can
+withdraw at any time by deleting it. The app says so on the Account page, before you create the
+account. The server's logs and backups rest on our legitimate interest in keeping the service
+secure and working (art. 6(1)(f)).</p>
 
 <h3>Processors, and transfer to the USA</h3>
 <table>
 <tr><th>Provider</th><th>Role</th><th>Where</th></tr>
-<tr><td><b>Clerk</b></td><td>Sign-in and account management: email, user ID and password (never in plain text).</td><td><b>USA</b></td></tr>
+<tr><td><b>Clerk</b></td><td>Sign-in and account management: email, name and profile picture (if Apple or Google hands them over), user ID, password (never in plain text), and the IP address and device of each sign-in.</td><td><b>USA</b></td></tr>
 <tr><td><b>Microsoft Azure</b></td><td>Server and database: everything saved with the account.</td><td><b>EU</b> (North Europe, Ireland)</td></tr>
-<tr><td><b>Apple</b></td><td>Push notifications (APNs), the Lock Screen card and Sign in with Apple.</td><td>USA</td></tr>
+<tr><td><b>Apple</b></td><td>Push notifications (APNs), the Lock Screen card, Sign in with Apple, and speech recognition when the phone cannot do it itself.</td><td>USA</td></tr>
 <tr><td><b>Google</b></td><td>Only if you sign in with Google.</td><td>USA</td></tr>
 </table>
+<p>Clerk and Microsoft process the data only on our behalf and must protect it at least as well
+as this policy does. Apple and Google handle their part under their own terms. Nobody else gets
+access to your data.</p>
 <p><b>The sign-in service is hosted in the USA.</b> Timber uses Clerk for accounts, and Clerk
-stores its data in the USA. Your email address and user ID are therefore transferred to and
-stored outside the EU/EEA.</p>
+stores its data in the USA. Everything Clerk holds about you is therefore transferred to and
+stored outside the EU/EEA: your email address, user ID, password (never in plain text), your
+name and profile picture if Apple or Google hands them over, and the IP address and device of
+each sign-in. The same goes for the request at the app's start, described under Without an
+account.</p>
 <p><b>Your drinking and health data are not.</b> They live in a database in North Europe and do
-not leave the EU. The exception is what has to reach your phone as a notification: the Lock
-Screen card and Claude's suggestions pass through Apple's push service.</p>
+not leave the EU. There are two exceptions. What has to reach your phone as a notification
+passes through Apple's push service: the Lock Screen card and Claude's suggestions. And if the
+phone cannot turn what you say into text itself, the recording is sent to Apple.</p>
 <p>The transfer rests on the safeguards agreed with Clerk (the European Commission's standard
 contractual clauses). If you use Sign in with Apple or Google, they also process your sign-in
 details in the USA under their own terms.</p>
 
 <h3>Retention</h3>
-<p>Data is kept while you have an account. Database backups are kept for 14 days. The server's
-technical logs (which call, when, the result and the phone's id) are kept for 90 days to find
-errors.</p>
+<p>Data is kept while you have an account. An entry you delete in the app is erased from the
+server with your account, or when you ask. Database backups are kept for 14 days. The server's
+technical logs are kept for 30 days to find errors. A log line holds which call was made, when,
+the result, the phone's id and how many entries were synced. It holds nothing you logged and no
+positions.</p>
 
 <h3>When you delete your account</h3>
 <p>In the app: <b>Settings → Account → Delete account</b>. Your account at our sign-in provider is
 deleted at once, and your data disappears from the account at once. It is erased from the server
-within 30 days, and the backups are overwritten 14 days later. Your phone keeps its own copy
-until you delete the app. If you used Sign in with Apple, also remove Timber from your Apple ID:
+30 days after you deleted the account, by a job that runs every day. The backups are overwritten
+14 days after that. Your phone keeps its own copy until you delete the app. If you used Sign in
+with Apple, also remove Timber from your Apple ID:
 on the iPhone under <b>Settings → your name → Sign in with Apple</b>.</p>
 
 <h3>Your rights</h3>
-<p>Under GDPR you have rights of access, rectification, erasure, restriction and portability. You
-can export your data as CSV under <b>Settings → Your data → Export data</b> and delete your
+<p>Under GDPR you have rights of access, rectification, erasure, restriction, portability and
+objection. You can withdraw your consent at any time: delete your account, or email
+<a href="mailto:timber@thore.me">timber@thore.me</a>. You can export your data as CSV under
+<b>Settings → Your data → Export data</b> and delete your
 account yourself. Anything else: email <a href="mailto:timber@thore.me">timber@thore.me</a>. You
 may complain to the Danish Data Protection Agency
 (<a href="https://www.datatilsynet.dk">Datatilsynet</a>).</p>
 
 <h3>Age, changes</h3>
-<p>Timber is for adults old enough to drink alcohol and is not directed at anyone under 18. If we
-change this policy, the date at the top changes, and material changes are announced in the
-app.</p>
+<p>Timber is for adults: you must be at least 18 and old enough to drink alcohol legally where
+you live. If we change this policy, the date at the top changes.</p>
 </div>
 
-<footer><a href="/">Timber</a> · <a href="/terms/">Vilkår</a> · <a href="/support/">Support</a></footer>
+<footer><a href="/">Timber</a> · <a href="/terms/">Vilkår</a> · <a href="/support/">Support</a> · <a href="/delete-account/">Slet konto</a></footer>
 </div>
 </body>
 </html>
